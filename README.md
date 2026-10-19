@@ -1,4 +1,4 @@
-# 🌱 EcoVision AI — Intelligent Waste Classification System
+# EcoVision AI — Intelligent Waste Classification System
 
 **EcoVision AI** is an end-to-end deep learning application that uses **computer vision and transfer learning** to classify waste images into different categories.
 
@@ -8,23 +8,23 @@ Users can upload a waste image, and EcoVision AI analyzes the image and returns 
 
 ---
 
-## 🚀 Live Demo
+##  Live Demo
 
-### 🌐 Web Application
+###  Web Application
 
 **https://goudalija44-cloud.github.io/eco-vision-ai/**
 
-### ⚡ FastAPI Backend
+###  FastAPI Backend
 
 **https://eco-vision-ai-api.onrender.com**
 
-### 💻 GitHub Repository
+###  GitHub Repository
 
 **https://github.com/goudalija44-cloud/eco-vision-ai**
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Waste segregation is an important part of effective recycling and waste management. However, identifying different types of waste manually can be difficult and time-consuming.
 
@@ -54,24 +54,24 @@ Prediction + Confidence
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-* ♻️ AI-powered waste image classification
-* 🧠 EfficientNet-B0 transfer learning
-* 🖼️ Image upload and preview
-* ⚡ FastAPI REST API
-* 📊 Confidence score
-* 🔝 Top-3 predictions
-* ⚠️ Low-confidence prediction handling
-* 🌐 Publicly deployed web application
-* 📱 Responsive frontend
-* 🔬 Model evaluation using accuracy, precision, recall and F1-score
-* 📈 Confusion matrix and classification report
-* 🧪 Separate training, validation and test datasets
+*  AI-powered waste image classification
+*  EfficientNet-B0 transfer learning
+*  Image upload and preview
+*  FastAPI REST API
+*  Confidence score
+*  Top-3 predictions
+*  Low-confidence prediction handling
+*  Publicly deployed web application
+*  Responsive frontend
+*  Model evaluation using accuracy, precision, recall and F1-score
+*  Confusion matrix and classification report
+*  Separate training, validation and test datasets
 
 ---
 
-## 🧠 Machine Learning
+##  Machine Learning
 
 ### Model
 
@@ -97,7 +97,7 @@ This allows the model to adapt pretrained visual features to the waste classific
 
 ---
 
-## ♻️ Waste Categories
+##  Waste Categories
 
 The RealWaste dataset contains 9 waste categories:
 
@@ -113,7 +113,7 @@ The RealWaste dataset contains 9 waste categories:
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 This project uses the **RealWaste dataset** from the UCI Machine Learning Repository.
 
@@ -131,7 +131,7 @@ Dataset source:
 
 ---
 
-## 🔄 Image Preprocessing
+##  Image Preprocessing
 
 Images are resized to:
 
@@ -157,7 +157,7 @@ std = [0.229, 0.224, 0.225]
 
 ---
 
-## 📈 Model Performance
+##  Model Performance
 
 The final model was evaluated on the held-out test dataset.
 
@@ -172,7 +172,7 @@ These results were obtained from the final test evaluation of the fine-tuned Eff
 
 ---
 
-## 🔬 Model Evaluation
+##  Model Evaluation
 
 The project includes multiple evaluation methods:
 
@@ -198,7 +198,7 @@ The trained model can also classify previously unseen images and return the top-
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```text
 eco-vision-ai/
@@ -225,7 +225,7 @@ eco-vision-ai/
 
 ---
 
-## 📓 Jupyter Notebook
+##  Jupyter Notebook
 
 The notebook contains the complete machine learning workflow:
 
@@ -261,7 +261,7 @@ Production Model
 
 ---
 
-## ⚙️ Backend
+##  Backend
 
 The backend is developed using **FastAPI**.
 
@@ -300,7 +300,7 @@ The backend is developed using **FastAPI**.
 
 ---
 
-## 🌐 Frontend
+##  Frontend
 
 The frontend is built using:
 
@@ -326,7 +326,7 @@ No React or Next.js is used in this project.
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 ### Machine Learning
 
@@ -362,7 +362,7 @@ No React or Next.js is used in this project.
 
 ---
 
-## 💻 Run Locally
+##  Run Locally
 
 ### 1. Clone the repository
 
@@ -411,7 +411,7 @@ http://127.0.0.1:8000/docs
 
 ---
 
-## 🧪 Testing the API
+##  Testing the API
 
 The Swagger interface can be used to test the `/predict` endpoint.
 
@@ -431,7 +431,7 @@ Then:
 
 ---
 
-## 📸 Project Screenshots
+##  Project Screenshots
 
 ### Dataset Distribution
 
@@ -505,7 +505,7 @@ Prediction result generated through the deployed EcoVision AI application.
 
 ---
 
-## 📁 Screenshots Directory
+##  Screenshots Directory
 
 ```text
 screenshots/
@@ -521,7 +521,7 @@ screenshots/
 ```
 
 
-## 🔐 Model Confidence
+##  Model Confidence
 
 EcoVision AI returns the probability of the predicted classes.
 
@@ -537,7 +537,7 @@ model/model_config.json
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 Possible future improvements include:
 
@@ -556,7 +556,7 @@ Possible future improvements include:
 
 ---
 
-## 🎯 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, I worked with:
 
@@ -580,7 +580,7 @@ Through this project, I worked with:
 
 ---
 
-## 👩‍💻 Project
+##  Project
 
 **EcoVision AI — Intelligent Waste Classification System**
 
